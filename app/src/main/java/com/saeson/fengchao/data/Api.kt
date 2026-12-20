@@ -189,6 +189,16 @@ object Api {
         request("POST", "/api/convert", gson.toJson(obj), cb)
     }
 
+    /** 一键开通：所有面板建同凭据账号并生成聚合订阅链接（服务端耗时较长，约 5-15 秒） */
+    fun provisionUser(name: String, password: String, trafficGb: Double, expiryDays: Int, cb: (Resp) -> Unit) {
+        val obj = JsonObject()
+        obj.addProperty("name", name)
+        obj.addProperty("password", password)
+        obj.addProperty("traffic_gb", trafficGb)
+        obj.addProperty("expiry_days", expiryDays)
+        request("POST", "/api/admin/provision-user", gson.toJson(obj), cb)
+    }
+
     // ---- 看板 / 全局 ----
 
     fun panelClients(cb: (Resp) -> Unit) {

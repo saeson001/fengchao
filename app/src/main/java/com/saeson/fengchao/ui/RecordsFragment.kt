@@ -82,6 +82,10 @@ class RecordsFragment : Fragment() {
             startActivity(Intent(requireContext(), NewRecordActivity::class.java))
         }
 
+        view.findViewById<TextView>(R.id.btn_provision).setOnClickListener {
+            startActivity(Intent(requireContext(), ProvisionActivity::class.java))
+        }
+
         load()
     }
 

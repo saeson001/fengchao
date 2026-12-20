@@ -67,3 +67,21 @@ data class ConvertResult(
     val config_name: String = "",
     val download_url: String = ""
 )
+
+data class ProvisionPanel(
+    val panel: String = "",
+    val inbound: String = "",
+    val port: Int = 0
+)
+
+data class ProvisionResult(
+    val success: Boolean = false,
+    val error: String = "",
+    val token: String = "",
+    val link: String = "",
+    val sub_id: String = "",
+    val uuid: String = "",
+    val node_count: Int = 0,
+    val panels: List<ProvisionPanel> = emptyList(),
+    val errors: List<String> = emptyList()
+)

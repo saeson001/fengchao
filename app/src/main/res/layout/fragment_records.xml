@@ -28,6 +28,15 @@
                 android:maxLines="1" />
 
             <TextView
+                android:id="@+id/btn_provision"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:text="@string/provision"
+                android:textColor="@color/brand_primary"
+                android:textSize="14sp" />
+
+            <TextView
                 android:id="@+id/btn_refresh_all"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"

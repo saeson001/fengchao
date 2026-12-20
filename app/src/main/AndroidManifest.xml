@@ -26,6 +26,7 @@
         <activity android:name=".ui.LockActivity" android:exported="false" />
         <activity android:name=".ui.RecordDetailActivity" android:exported="false" />
         <activity android:name=".ui.NewRecordActivity" android:exported="false" />
+        <activity android:name=".ui.ProvisionActivity" android:exported="false" />
         <activity
             android:name=".ui.PanelWebViewActivity"
             android:exported="false"
